@@ -35,7 +35,9 @@
 ```java
 public class BhavyGol {
     private final String role = "Computer Science Student & Software Engineer";
-    private final String location = "India 🇮🇳";
+    private final String studentId = "25CS016";
+    private final String college = "CSPIT, CHARUSAT University";
+    private final String location = "Gujarat, India 🇮🇳";
     
     private final String[] coreSpecialties = {
         "Java Enterprise & Object-Oriented Architecture",
@@ -51,7 +53,7 @@ public class BhavyGol {
 }
 ```
 
-- 🎓 **Education:** Computer Science Engineering student focused on Backend Architecture & AI Systems.
+- 🎓 **Education:** B.Tech Computer Science & Engineering (`25CS016`) at **CSPIT, CHARUSAT University** — focused on Backend Architecture, AI/ML & Applied Systems.
 - ☕ **Core Stack:** Strengthening **Java**, **Object-Oriented Design**, and **RESTful Backend Services**.
 - 🤖 **AI & RAG:** Building **Retrieval-Augmented Generation** tools using **Qdrant Vector DB** & **SentenceTransformers**.
 - 🌐 **Web Dev:** Creating responsive web apps with **Node.js, Express, React, and FastAPI**.
@@ -140,6 +142,25 @@ CURRENT STATUS: 🟢 ACTIVE & BUILDING REVOLUTIONARY SOFTWARE 🚀
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Featured Engineering Projects
+
+> Independent research & engineering prototypes covering **AI/ML, Hybrid RAG, Cybersecurity, Healthcare NLP, FinTech, Smart Cities, Graph Routing & Java Security** — many inspired by real-world **SIH (Smart India Hackathon)** and major hackathon problem statements. Every repository includes runnable source code, automated tests, and architecture documentation.
+
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**`campus-rag-copilot`**](https://github.com/Bhavy901/campus-rag-copilot) | AI / Hybrid RAG | Python · NumPy · pypdf | BM25 + Truncated SVD (LSA) with Reciprocal Rank Fusion, exact `[doc#chunk]` citations, low-confidence abstention (15/15 tests, interactive UI). |
+| [**`phish-shield-ai`**](https://github.com/Bhavy901/phish-shield-ai) | Cybersecurity / ML | Python · NumPy | 26-feature URL/email phishing detector using IRLS L2 logistic regression, zero domain-leakage split, exact log-odds explanations (20/20 tests, SOC UI). |
+| [**`agri-guard-ml`**](https://github.com/Bhavy901/agri-guard-ml) | AgriTech / ML | Python · NumPy · Matplotlib | Pure-NumPy multinomial softmax crop disease classifier + agronomic yield-risk advisory rules with attribution & evaluation chart (15/15 tests, web UI). |
+| [**`med-triage-nlp`**](https://github.com/Bhavy901/med-triage-nlp) | Healthcare AI / NLP | Python · NumPy | English/Hindi/Gujarati transliterated symptom normalizer, negation detection, Naive Bayes + emergency red-flag overrides (17/17 tests, educational prototype). |
+| [**`finflow-fraud-sentinel`**](https://github.com/Bhavy901/finflow-fraud-sentinel) | FinTech / Anomaly Detection | Python · NumPy · JS | Real-time fraud scoring via Welford online stats, Haversine impossible-travel, velocity bursts & pure-NumPy Isolation Forest (13/13 tests, live dashboard). |
+| [**`traffic-pulse-optimizer`**](https://github.com/Bhavy901/traffic-pulse-optimizer) | Smart Cities / Simulation | Python · NumPy · Matplotlib | Discrete-event corridor simulator comparing Fixed-Time, Longest-Queue & Max-Pressure adaptive signals with safety invariants (8/8 tests, charts). |
+| [**`disaster-mesh-dispatch`**](https://github.com/Bhavy901/disaster-mesh-dispatch) | Disaster Logistics / Graphs | Node.js · ESM · SVG | Zero-dependency Dijkstra + Yen k-shortest safe routes & multi-depot shelter capacity allocator with interactive hazard map (12/12 tests). |
+| [**`sentinel-audit-java`**](https://github.com/Bhavy901/sentinel-audit-java) | Backend / API Security | Java 17+ · Concurrency | Thread-safe Token Bucket & Sliding Window Log limiters + tamper-evident SHA-256 hash-chained audit ledger (`--serve` + 15/15 tests). |
+| [**`Security-Entry---Exit-Management-System`**](https://github.com/Bhavy901/Security-Entry---Exit-Management-System) | Computer Vision / Security | Python · Jupyter | Three-camera security monitoring workflow with AI-powered threat detection. |
+| [**`oop`**](https://github.com/Bhavy901/oop) | Core Java / OOP | Java | Object-Oriented Programming (`CEUE203`) practicals (1–14) & MiniBank capstone project. |
 
 ---
 
